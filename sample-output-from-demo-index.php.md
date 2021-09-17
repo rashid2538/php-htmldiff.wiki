@@ -1,4 +1,16 @@
-The following is the output from demo/index.php found in the download.
+The following is the output from demo/index.php found in the download (not using any CSS enhancement).
+<BR><BR>
+Use CSS on ins and del tags to enhance the output
+
+<pre>
+ins {
+   background-color:#CAECCA;
+}
+del {
+   background-color:#EEA2A2;
+}
+</pre>
+
 <BR><BR><HR>
 <h2>Old html</h2><p><i>This is</i> some sample text to <strong>demonstrate</strong> the capability of the <strong>HTML diff tool</strong>.</p>
                                 <p>It is based on the <b>Ruby</b> implementation found <a href="http://github.com/myobie/htmldiff">here</a>. Note how the link has no tooltip</p>
